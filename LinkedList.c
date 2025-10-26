@@ -170,8 +170,7 @@ int main(void) {
         printf("8. Cleanup and exit\n");
         printf("Choose an option: ");
         if (scanf("%d", &choice) != 1) {
-            // clear input
-            int c; while ((c = getchar()) != '\n' && c != EOF) ;
+            int c; while ((c = getchar()) != '\n' && c != EOF);
             printf("Invalid input. Try again.\n");
             continue;
         }
@@ -228,4 +227,3 @@ int main(void) {
     }
     return 0;
 }
-// Linked List implementation in C
